@@ -28,8 +28,8 @@ def main():
     print(f"Found {num_words} total words")
     print(f"--------- Character Count -------")
     for item in sorted_char:
-        if item["char"].isalpha() == True:
-            print(f"{item["char"]}: {item["num"]}")
+        if item["char"].isalpha():
+            print(f'{item["char"]}: {item["num"]}')
     print(f"============= END ===============")
     
 main()
