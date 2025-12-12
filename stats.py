@@ -6,11 +6,7 @@ def count_characters(content):
     characters_dic = {}
     
     for char in content:
-        characters_dic[char] = 0
-        if char in characters_dic:
-            characters_dic[char] += 1
-        else:
-            characters_dic[char] = 1
+        characters_dic[char] = characters_dic.get(char,0) + 1
 
     return characters_dic
 
