@@ -22,7 +22,7 @@ def main():
     num_words = get_num_words(content)
     num_characters = count_characters(content.lower())
     sorted_char = characters_sorted(num_characters)
-    print(f"============ BOOKBOT ============")
+    print(f"============ BOOKBOT2 ============")
     print(f"Analyzing book found at {path}...")
     print(f"----------- Word Count ----------")
     print(f"Found {num_words} total words")
